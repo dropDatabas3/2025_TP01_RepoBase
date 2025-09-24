@@ -17,6 +17,7 @@ function multiplicar(a, b) {
 }
 
 function dividir(a, b) {
+    // FIX: Corregir condición - solo debe fallar cuando b es exactamente 0
     if (b === 0) {
         throw new Error("No se puede dividir por cero");
     }
