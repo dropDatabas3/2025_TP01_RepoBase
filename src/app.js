@@ -48,5 +48,17 @@ function demoCalculadora() {
 // Ejecutar saludo inicial
 saludar();
 
+// Operaciones avanzadas (work in progress)
+function potencia(base, exponente) {
+    return Math.pow(base, exponente);
+}
+
+function raizCuadrada(numero) {
+    if (numero < 0) {
+        throw new Error("No se puede calcular raíz cuadrada de número negativo");
+    }
+    return Math.sqrt(numero);
+}
+
 // Ejecutar demo de calculadora
 demoCalculadora();
